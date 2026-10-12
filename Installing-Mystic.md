@@ -1,5 +1,3 @@
-# Installing Mystic
-
 > **Documentation status:** Draft  
 > **Verification:** Needs verification against a named Mystic release and platform.
 
