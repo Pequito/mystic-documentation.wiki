@@ -1,5 +1,3 @@
-# Mystic Directory Structure
-
 > **Documentation status:** Draft  
 > **Verification:** Needs verification against a named Mystic release and platform.
 
